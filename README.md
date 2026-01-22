@@ -14,33 +14,39 @@ Manage Doctors, Employees, Clients, Bookings, and Departments efficiently.
 ## Installation
 
 1. **Clone the repository**:
-   `ash
+   ```bash
    git clone <repository_url>
-   `
+   cd asad
+   ```
 
-2. **Install dependencies**:
-   Ensure you have Python and Django installed.
-   `ash
-   pip install django
-   `
+2. **Set up Environment Variables**:
+   Copy `.env.example` to `.env` and fill in your secrets.
+   ```bash
+   copy .env.example .env
+   ```
 
-3. **Database Migrations**:
-   `ash
+3. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Database Migrations**:
+   ```bash
    python manage.py makemigrations
    python manage.py migrate
-   `
+   ```
 
-4. **Create Superuser**:
-   `ash
+5. **Create Superuser**:
+   ```bash
    python manage.py createsuperuser
-   `
+   ```
 
-5. **Run Server**:
-   `ash
+6. **Run Server**:
+   ```bash
    python manage.py runserver
-   `
+   ```
 
 ## Usage
-- Access /login/ to sign in.
-- Dashboard provides overview of system status.
+- Access `/login/` to sign in.
+- Dashboard provides an overview of system status.
 - Use the sidebar to navigate between modules.
